@@ -3,6 +3,7 @@
 ## Links
 * https://github.com/ActiveVisionLab/Awesome-LLM-3D?tab=readme-ov-file#3d-embodied-agent
 * https://github.com/git-disl/awesome-LLM-game-agent-papers?tab=readme-ov-file
+* https://github.com/fendouai/awesome-embodied-ai
 
 ## 3D embodied AI environment
 * http://virtual-home.org/
